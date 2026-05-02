@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bean | Premium Coffee</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+
+    <nav class="navbar">
+        <div class="logo">Brew & Bean</div>
+        <div class="nav-links">
+            <button class="nav-btn active" data-target="home">Home</button>
+            <button class="nav-btn" data-target="products">Products</button>
+            <button class="nav-btn" data-target="login">Login</button>
+            <button class="nav-btn" data-target="register">Register</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Home Section -->
+        <section id="home" class="tab-content active">
+            <div class="glass-card hero-card">
+                <h1>Welcome to Brew & Bean</h1>
+                <p>Experience the finest coffee crafted with passion and soft elegance.</p>
+
+                <div class="features-row">
+                    <div class="feature">
+                        <span class="icon">🌱</span>
+                        <h4>Fresh Beans</h4>
+                        <p>Locally sourced everyday</p>
+                    </div>
+                    <div class="feature">
+                        <span class="icon">☕</span>
+                        <h4>Master Baristas</h4>
+                        <p>Crafted to perfection</p>
+                    </div>
+                    <div class="feature">
+                        <span class="icon">✨</span>
+                        <h4>Cozy Vibes</h4>
+                        <p>Your second home</p>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <div class="info-details">
+                        <p><strong>📍 Location:</strong> Soran king coffee</p>
+                        <p><strong>🕒 Hours:</strong> Mon-Sun 9:00 AM - 11:00 PM</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm3.98-10.822a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <button class="primary-btn"
+                    onclick="document.querySelector('[data-target=\'products\']').click()">Explore Products</button>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="tab-content">
+            <div class="glass-card">
+                <h2>Our Premium Selection</h2>
+
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="hot">Hot</button>
+                    <button class="filter-btn" data-filter="cold">Cold</button>
+                    <button class="filter-btn" data-filter="beans">Beans</button>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Hot Products -->
+                    <div class="product-item" data-category="hot">
+                        <div class="badge">Best Seller</div>
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=400&q=80"
+                            alt="Latte">
+                        <h3>Creamy Latte</h3>
+                        <p>$4.50</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-item" data-category="hot">
+                        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=400&q=80"
+                            alt="Espresso">
+                        <h3>Rich Espresso</h3>
+                        <p>$3.00</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-item" data-category="hot">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=400&q=80"
+                            alt="Cappuccino">
+                        <h3>Soft Cappuccino</h3>
+                        <p>$4.00</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-item" data-category="hot">
+                        <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=400&q=80"
+                            alt="Caramel Macchiato">
+                        <h3>Caramel Macchiato</h3>
+                        <p>$4.75</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-item" data-category="hot">
+                        <img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?auto=format&fit=crop&w=400&q=80"
+                            alt="Mocha">
+                        <h3>Classic Mocha</h3>
+                        <p>$4.50</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+
+                    <!-- Cold Products -->
+                    <div class="product-item" data-category="cold">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=400&q=80"
+                            alt="Iced Coffee">
+                        <h3>Iced Americano</h3>
+                        <p>$3.50</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-item" data-category="cold">
+                        <div class="badge">New</div>
+                        <img src="https://images.unsplash.com/photo-1576402187878-974f70c890a5?auto=format&fit=crop&w=400&q=80"
+                            alt="Matcha">
+                        <h3>Matcha Latte</h3>
+                        <p>$5.00</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-item" data-category="cold">
+                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=400&q=80"
+                            alt="Iced Latte">
+                        <h3>Iced Vanilla Latte</h3>
+                        <p>$4.75</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-item" data-category="cold">
+                        <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=400&q=80"
+                            alt="Cold Brew">
+                        <h3>Cold Brew</h3>
+                        <p>$4.25</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-item" data-category="cold">
+                        <img src="https://images.unsplash.com/photo-1620916297397-a4a5402a3c6c?auto=format&fit=crop&w=400&q=80"
+                            alt="Caramel Frappe">
+                        <h3>Caramel Frappe</h3>
+                        <p>$5.50</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-item" data-category="cold">
+                        <div class="badge">Limited</div>
+                        <img src="https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=400&q=80"
+                            alt="Strawberry Frappe">
+                        <h3>Strawberry Frappe</h3>
+                        <p>$5.75</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+
+                    <!-- Beans Products -->
+                    <div class="product-item" data-category="beans">
+                        <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=400&q=80"
+                            alt="Coffee Beans">
+                        <h3>Premium Beans (1lb)</h3>
+                        <p>$15.00</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-item" data-category="beans">
+                        <img src="https://images.unsplash.com/photo-1611162458324-aae1eb4129a4?auto=format&fit=crop&w=400&q=80"
+                            alt="Espresso Beans">
+                        <h3>Espresso Roast (1lb)</h3>
+                        <p>$16.00</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-item" data-category="beans">
+                        <img src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9?auto=format&fit=crop&w=400&q=80"
+                            alt="Decaf Beans">
+                        <h3>Decaf Blend (1lb)</h3>
+                        <p>$14.50</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-item" data-category="beans">
+                        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=400&q=80"
+                            alt="Colombian Beans">
+                        <h3>Colombian Supremo</h3>
+                        <p>$17.50</p>
+                        <button class="primary-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Login Section -->
+        <section id="login" class="tab-content">
+            <div class="glass-card split-card">
+                <div class="split-image login-bg"></div>
+                <div class="form-container">
+                    <h2>Welcome Back</h2>
+                    <p class="subtitle">Sign in to your coffee account</p>
+
+                    <div class="social-login">
+                        <button class="social-btn">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg"
+                                alt="Google Logo" width="20" height="20">
+                            Google
+                        </button>
+                        <button class="social-btn">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/Apple_logo_white.svg"
+                                alt="Apple Logo" width="20" height="20">
+                            Apple
+                        </button>
+                    </div>
+                    <div class="divider"><span>OR</span></div>
+
+                    <form id="loginForm">
+                        <div class="input-group">
+                            <label for="loginEmail">Email</label>
+                            <input type="email" id="loginEmail" placeholder="name@example.com" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="loginPassword">Password</label>
+                            <input type="password" id="loginPassword" placeholder="••••••••" required>
+                        </div>
+                        <div class="forgot-password">
+                            <a href="#">Forgot Password?</a>
+                        </div>
+                        <button type="submit" class="primary-btn full-width">Sign In</button>
+                    </form>
+                    <p class="switch-form">Don't have an account? <a href="#"
+                            onclick="document.querySelector('[data-target=\'register\']').click(); return false;">Register
+                            here</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Register Section -->
+        <section id="register" class="tab-content">
+            <div class="glass-card split-card">
+                <div class="form-container">
+                    <h2>Create Account</h2>
+                    <p class="subtitle">Join our coffee community</p>
+
+                    <div class="social-login">
+                        <button class="social-btn">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg"
+                                alt="Google Logo" width="20" height="20">
+                            Google
+                        </button>
+                        <button class="social-btn">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/Apple_logo_white.svg"
+                                alt="Apple Logo" width="20" height="20">
+                            Apple
+                        </button>
+                    </div>
+                    <div class="divider"><span>OR</span></div>
+
+                    <form id="registerForm">
+                        <div class="input-group">
+                            <label for="regName">Full Name</label>
+                            <input type="text" id="regName" placeholder="John Doe" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="regEmail">Email</label>
+                            <input type="email" id="regEmail" placeholder="name@example.com" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="regPassword">Password</label>
+                            <input type="password" id="regPassword" placeholder="••••••••" required>
+                        </div>
+                        <button type="submit" class="primary-btn full-width">Sign Up</button>
+                    </form>
+                    <p class="switch-form">Already have an account? <a href="#"
+                            onclick="document.querySelector('[data-target=\'login\']').click(); return false;">Login
+                            here</a></p>
+                </div>
+                <div class="split-image register-bg"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
